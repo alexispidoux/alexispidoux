@@ -1,38 +1,57 @@
 # Alexis Pidoux
 
-**Building software. Exploring AI.**
+**Software Engineering · Artificial Intelligence · Product Development**
 
-I'm interested in software development, artificial intelligence and product engineering.
+I explore the intersection of software, AI and product engineering.
 
-I enjoy turning ideas into functional products, exploring new technologies and understanding how software systems are designed and built.
+My work focuses on turning ideas into functional digital products, experimenting with modern technologies and understanding how software systems are designed.
 
-## Interests
-
-- Software Engineering
-- Artificial Intelligence
-- Full-Stack Development
-- Product Design
-- Software Architecture
+---
 
 ## Selected Projects
 
-*Coming soon.*
+### NEXORA — Document Processing
+A document processing application built with React and TypeScript.
 
-## Currently Exploring
+- PDF text extraction
+- Invoice data parsing
+- Anomaly detection
+- Document management and exports
 
-Modern web technologies, AI-powered applications and software architecture.
+[Explore repository →](https://github.com/alexispidoux/nexora-document-ai)
 
-<!--
-**alexispidoux/alexispidoux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### ALPES 360
+A project exploring digital experiences around mountain sports and outdoor activities.
 
-Here are some ideas to get you started:
+[Explore repository →](https://github.com/alexispidoux/alpes360)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Engineering Interests
+
+- Software architecture
+- Full-stack application development
+- Artificial intelligence
+- Data processing
+- Human-computer interaction
+- Product design
+
+## Technology & Tools
+
+**Development:** React · TypeScript · JavaScript · Vite
+
+**Data & Backend:** Supabase
+
+**AI-assisted development:** Claude Code · ChatGPT
+
+## GitHub Activity
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=alexispidoux&show_icons=true&hide_border=true&bg_color=071426&title_color=8DBBFF&icon_color=8DBBFF&text_color=DCE8F5)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=alexispidoux&layout=compact&hide_border=true&bg_color=071426&title_color=8DBBFF&text_color=DCE8F5)
+
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=alexispidoux&bg_color=071426&color=8DBBFF&line=5B91D1&point=DCE8F5&hide_border=true)
+
+---
+
+*Always exploring. Always building.*
