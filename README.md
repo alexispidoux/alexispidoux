@@ -1,5 +1,3 @@
-## Hi there 👋
-
 # Alexis Pidoux
 
 **Building software. Exploring AI.**
