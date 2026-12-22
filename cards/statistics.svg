@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+        width="1000" height="530" viewBox="0 0 1000 530">
+
+    <defs>
+        <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#101D2D"/>
+            <stop offset="100%" stop-color="#172B40"/>
+        </linearGradient>
+
+        <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#77BFFF"/>
+            <stop offset="100%" stop-color="#B8E1FF"/>
+        </linearGradient>
+
+        <style>
+            text {
+                font-family: -apple-system, BlinkMacSystemFont,
+                'Segoe UI', sans-serif;
+            }
+
+            .eyebrow {
+                fill: #8EA7BD;
+                font-size: 11px;
+                letter-spacing: 2.5px;
+                font-weight: 600;
+            }
+
+            .heading {
+                fill: #F3F8FC;
+                font-size: 25px;
+                font-weight: 600;
+            }
+
+            .metric {
+                fill: #F5F9FC;
+                font-size: 32px;
+                font-weight: 600;
+            }
+
+            .metric-label {
+                fill: #91A8BC;
+                font-size: 12px;
+                letter-spacing: 1.4px;
+            }
+
+            .language {
+                fill: #DCEAF5;
+                font-size: 14px;
+                font-weight: 500;
+            }
+
+            .percentage {
+                fill: #9EB7CB;
+                font-size: 12px;
+            }
+        </style>
+    </defs>
+
+    <rect width="1000" height="530" rx="20" fill="url(#background)"/>
+
+    <circle cx="920" cy="50" r="115" fill="#8CCBFF" opacity="0.035"/>
+    <circle cx="920" cy="50" r="75" fill="none"
+            stroke="#8CCBFF" stroke-opacity="0.08"/>
+
+    <text x="50" y="48" class="eyebrow">
+        ALEXIS PIDOUX · GITHUB PROFILE
+    </text>
+
+    <text x="50" y="91" class="heading">
+        Engineering overview
+    </text>
+
+    <rect x="50" y="111" width="900" height="1"
+          fill="#38516A" opacity="0.7"/>
+
+    <!-- METRICS -->
+
+    <rect x="50" y="137" width="280" height="105"
+          rx="12" fill="#1C3045" stroke="#30485F"/>
+
+    <rect x="360" y="137" width="280" height="105"
+          rx="12" fill="#1C3045" stroke="#30485F"/>
+
+    <rect x="670" y="137" width="280" height="105"
+          rx="12" fill="#1C3045" stroke="#30485F"/>
+
+    <text x="75" y="184" class="metric">04</text>
+    <text x="75" y="216" class="metric-label">PUBLIC PROJECTS</text>
+
+    <text x="385" y="184" class="metric">00</text>
+    <text x="385" y="216" class="metric-label">GITHUB STARS</text>
+
+    <text x="695" y="184" class="metric">03</text>
+    <text x="695" y="216" class="metric-label">LANGUAGES DETECTED</text>
+
+    <!-- LANGUAGES -->
+
+    <text x="50" y="279" class="eyebrow">
+        TECHNOLOGY DISTRIBUTION
+    </text>
+
+    
+        <text x="60" y="302" class="language">TypeScript</text>
+
+        <rect x="250" y="290" width="480" height="7"
+              rx="3.5" fill="#263B52"/>
+
+        <rect x="250" y="290" width="350.90" height="7"
+              rx="3.5" fill="#8CCBFF"/>
+
+        <text x="755" y="302" class="percentage">
+            73.1%
+        </text>
+        
+        <text x="60" y="344" class="language">CSS</text>
+
+        <rect x="250" y="332" width="480" height="7"
+              rx="3.5" fill="#263B52"/>
+
+        <rect x="250" y="332" width="127.82" height="7"
+              rx="3.5" fill="#8CCBFF"/>
+
+        <text x="755" y="344" class="percentage">
+            26.6%
+        </text>
+        
+        <text x="60" y="386" class="language">HTML</text>
+
+        <rect x="250" y="374" width="480" height="7"
+              rx="3.5" fill="#263B52"/>
+
+        <rect x="250" y="374" width="1.28" height="7"
+              rx="3.5" fill="#8CCBFF"/>
+
+        <text x="755" y="386" class="percentage">
+            0.3%
+        </text>
+        
+
+    <rect x="50" y="490" width="900" height="1"
+          fill="#38516A" opacity="0.7"/>
+
+    <text x="50" y="512"
+          fill="#718DA5" font-size="10" letter-spacing="1.2">
+        LIVE DATA · PUBLIC GITHUB REPOSITORIES · alexispidoux
+    </text>
+
+    <rect x="908" y="505" width="42" height="3"
+          rx="1.5" fill="url(#accent)"/>
+
+    </svg>
+    

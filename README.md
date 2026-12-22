@@ -1,57 +1,77 @@
-# Alexis Pidoux
 
-**Software Engineering · Artificial Intelligence · Product Development**
+<div align="center">
+  <img src="cards/hero.svg" width="100%" alt="Alexis Pidoux — Software Engineering & AI"/>
+</div>
 
-I explore the intersection of software, AI and product engineering.
-
-My work focuses on turning ideas into functional digital products, experimenting with modern technologies and understanding how software systems are designed.
+<div align="center">
+  <h1>Alexis Pidoux</h1>
+  <p><strong>SOFTWARE ENGINEERING · ARTIFICIAL INTELLIGENCE · PRODUCT DEVELOPMENT</strong></p>
+  <p>Exploring technology. Designing systems. Building products.</p>
+</div>
 
 ---
+
+## Engineering Overview
+
+<div align="center">
+  <img src="cards/statistics.svg" width="100%" alt="GitHub statistics and technology distribution"/>
+</div>
 
 ## Selected Projects
 
-### NEXORA — Document Processing
-A document processing application built with React and TypeScript.
+### NEXORA — Document AI
 
-- PDF text extraction
-- Invoice data parsing
-- Anomaly detection
-- Document management and exports
+**Document processing and intelligent data extraction.**
 
-[Explore repository →](https://github.com/alexispidoux/nexora-document-ai)
+A web application designed to simplify document management, extract structured information from PDF files and identify potential anomalies.
 
-### ALPES 360
-A project exploring digital experiences around mountain sports and outdoor activities.
+- PDF import and text extraction
+- Structured invoice data parsing
+- Document validation and anomaly detection
+- CSV import and export
+- Interactive dashboard
 
-[Explore repository →](https://github.com/alexispidoux/alpes360)
+**Stack:** React · TypeScript · Vite · PDF.js · jsPDF
 
----
+[View repository](https://github.com/alexispidoux/nexora-document-ai)
 
-## Engineering Interests
+### ALPES 360 — Mountain Sports Platform
 
-- Software architecture
-- Full-stack application development
-- Artificial intelligence
-- Data processing
-- Human-computer interaction
-- Product design
+A digital project focused on mountain sports, cycling, outdoor experiences and creator content.
 
-## Technology & Tools
+- Platform and interface development
+- Digital experience design
+- Content and community-oriented features
 
-**Development:** React · TypeScript · JavaScript · Vite
-
-**Data & Backend:** Supabase
-
-**AI-assisted development:** Claude Code · ChatGPT
-
-## GitHub Activity
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=alexispidoux&show_icons=true&hide_border=true&bg_color=071426&title_color=8DBBFF&icon_color=8DBBFF&text_color=DCE8F5)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=alexispidoux&layout=compact&hide_border=true&bg_color=071426&title_color=8DBBFF&text_color=DCE8F5)
-
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=alexispidoux&bg_color=071426&color=8DBBFF&line=5B91D1&point=DCE8F5&hide_border=true)
+[View repository](https://github.com/alexispidoux/alpes360)
 
 ---
 
-*Always exploring. Always building.*
+## Technical Interests
+
+| Domain | Areas of exploration |
+|---|---|
+| Software Engineering | Application architecture, frontend development |
+| Artificial Intelligence | AI-powered applications, intelligent workflows |
+| Product Development | UX, interfaces, functional prototypes |
+| Web Technologies | React, TypeScript, modern web ecosystems |
+
+## Technology Stack
+
+<div align="center">
+
+`React` · `TypeScript` · `JavaScript` · `Python` · `HTML` · `CSS` · `Vite` · `Git` · `GitHub`
+
+</div>
+
+## Current Direction
+
+Building and experimenting with software products, exploring AI integration and developing a stronger understanding of software architecture.
+
+---
+
+<div align="center">
+  <sub>ALPINE MINDSET · ENGINEERING APPROACH · CONTINUOUS LEARNING</sub>
+  <br/>
+  <sub>Alexis Pidoux · France</sub>
+</div>
